@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Gautam-0999/Gautam-0999/main/hero.svg" alt="Gautam Chopra. Finding patterns. Exploring intelligence. Machine learning, data analysis and open source." width="100%" />
+  <img src="https://raw.githubusercontent.com/Gautam-0999/Gautam-0999/main/hero.svg" alt="Gautam Chopra. Finding patterns, exploring intelligence. Machine learning, data analysis, and open source." width="100%" />
 </p>
 
 <p align="center">
